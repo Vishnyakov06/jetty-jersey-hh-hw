@@ -1,0 +1,1 @@
+INSERT INTO vacancies (title, company, salary) VALUES ('Java Developer', 'Tech Corp', 5000), ('Senior Java Developer', 'Innovate Inc', 7500), ('Spring Boot Engineer', 'Code Labs', 6200), ('Full Stack Developer', 'Web Solutions', 5800), ('DevOps Engineer', 'Cloud Systems', 6800);
